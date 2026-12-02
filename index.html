@@ -776,16 +776,19 @@
       overflow-wrap: anywhere;
     }
     .academy-promo-art {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 205px;
+      align-self: stretch;
+      min-height: 245px;
+      overflow: hidden;
       border-radius: 18px;
-      background:
-        radial-gradient(circle at 50% 35%, rgba(159,225,203,0.85), transparent 58%),
-        linear-gradient(145deg, rgba(255,255,255,0.35), rgba(29,158,117,0.12));
-      color: #0F6E56;
-      font-size: clamp(5rem, 11vw, 8rem);
+      background: #DDF3E8;
+    }
+    .academy-promo-art img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 245px;
+      object-fit: cover;
+      object-position: 53% center;
     }
     @media (max-width: 680px) {
       .academy-promo {
@@ -794,7 +797,8 @@
         margin-top: 28px;
         padding: 25px 21px;
       }
-      .academy-promo-art { min-height: 120px; font-size: 5rem; }
+      .academy-promo-art { min-height: 210px; }
+      .academy-promo-art img { min-height: 210px; max-height: 300px; }
       .academy-promo-actions { align-items: stretch; flex-direction: column; }
       .academy-promo-link, .academy-promo-url { width: 100%; }
     }
@@ -969,7 +973,7 @@
           </a>
         </div>
       </div>
-      <div class="academy-promo-art" aria-hidden="true">📚</div>
+      <div class="academy-promo-art"><img src="student-learning-quran-online.png" alt="A teacher guiding a young learner wearing headphones at a laptop" width="1381" height="1024" loading="lazy" decoding="async"></div>
     </div>
 
     <br>
